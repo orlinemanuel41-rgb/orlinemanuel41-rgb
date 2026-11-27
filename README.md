@@ -1,6 +1,8 @@
 ## Hi there 👋
 
 i'm orlin Enmanuel, i am from the Dominican Republic, as you can clearly see in my github profile description i'm a SE enthusiast, currently i'm a teen and i program as a hobby, i'm a semi-traditionalist developer because i mostly program without using AI but i sometimes tend to use it for debugging, studying or brainstorming as i clearly point in some of my programs, right now i mostly focus on python and C, as for this moment i've only posted C (raylib) projects but i'm thinking of putting some python projects ahead, i mostly focus on doing some experiments, recreations, excercises or my own ideas, if someone sees this i'd be glad to have tutory from someone else becuase being self-taught is kinda hard.
+
+here my first actual repository: https://github.com/orlinemanuel41-rgb/C-projects1
 <!--
 **orlinemanuel41-rgb/orlinemanuel41-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
